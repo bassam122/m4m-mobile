@@ -1,0 +1,7 @@
+<!-- Add these keys to your ios/Runner/Info.plist -->
+<key>NSCameraUsageDescription</key>
+<string>m4m needs camera access to photograph your clothing</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>m4m needs photo library access to select clothing images</string>
+<key>NSPhotoLibraryAddUsageDescription</key>
+<string>m4m needs permission to save generated images to your photo library</string>
